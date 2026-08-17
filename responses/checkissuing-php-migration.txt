@@ -1,0 +1,23 @@
+Hi,
+
+Thanks for the invite. I run a small dev agency (Techaround, San Diego, est. 2012) and have lived in PHP/MySQL production environments for a long time, including a school lunch platform we've maintained for years that runs Authorize.net payments across 40 schools and processes $3M+/year, so I know what's at stake when the database under a real-money system needs to change.
+
+A few relevant migrations:
+- Cut over a legacy PHP/MySQL ordering platform to a normalized schema while keeping nightly payouts running, using shadow tables and dual-writes during the cutover.
+- pt-online-schema-change on multi-million-row tables to add indexes and modify columns without locking writes.
+- Phinx-based versioned migrations as the standard on the platforms my team owns. Every change is reviewable, reversible, tied to a deploy.
+
+Zero-downtime approach I default to:
+1. Expand-then-contract: add new columns/tables, dual-write, backfill, switch reads, drop the old. Never a single destructive ALTER.
+2. pt-online-schema-change or gh-ost for any table large enough that a direct ALTER would hold a metadata lock long enough to matter.
+3. Full logical backup plus row-count and checksum baseline on critical tables before; same checks diffed after.
+4. Every migration has a working down() and is dry-run on a staging clone first.
+5. Written runbook before the cutover: owners, abort conditions, rollback trigger.
+
+Timeline depends on the current schema's size and shape, but assessment plus plan is usually a few days, and most migrations I handle wrap in 2 to 4 weeks of focused work.
+
+Rate: $95/hr.
+
+Happy to look at the schema together on a call.
+
+Stephane

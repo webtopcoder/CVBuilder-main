@@ -1,0 +1,69 @@
+=== COVER LETTER ===
+
+Hi,
+
+Read the whole description. A few honest things up front, then where I match.
+
+I run a small dev agency (Techaround, San Diego, est. 2012). I'm not a single full-time hire. If you need exactly that, fair enough. If "amazing freelance" is still on the table, here's what's relevant.
+
+Stack alignment:
+- TypeScript/Node.js is my daily driver. Long-term work is an Nx monorepo with a NestJS backend and several React frontends for an EdTech client (5+ years deep, still active).
+- Supabase plus Next.js on Vercel: I built a municipal airport operations system from scratch on this stack. Postgres schemas with RLS, Supabase Auth, Edge Functions, Storage, lease management, GIS with OpenLayers, payment workflows, maintenance task tracking.
+- Serverless functions, REST APIs, and webhook integrations: cron-based Stripe installment plans, Cloudflare A/B routing, third-party integrations across SendGrid, Mixpanel, Segment, QuickBooks, Authorize.net.
+
+AI workflow building (the "AirOps but actually works" part):
+- RAG chatbot over course video transcripts using embeddings and a vector store, with retrieval that returns the right chunks consistently (collaboration with another senior dev).
+- Career-matching chatbot that takes user inputs and surfaces fits.
+- AI SMS engagement system: branching logic, scheduled follow-ups, structured outputs.
+- For my own SaaS (Projectous, 10+ years), I built an MCP server that lets clients trigger AI-driven code changes on their projects without having the code locally.
+
+The reason these matter for SEO/AEO workflows: the hard part isn't calling an LLM, it's the surrounding code. Queue management, retries, idempotency, structured output, caching, cost control, observability, and reliable inputs and outputs at scale. That's where AirOps-style tools fall apart and where I spend my time.
+
+Security: I treat it as a first-class concern, not a checklist at the end. RLS on every Supabase table, server-side validation, secrets in env or a managed store (never client-side), least-privilege keys per integration, parameterized queries, signed webhooks, and OWASP Top 10 hygiene by default. Most recent work has been in fintech-adjacent and EdTech contexts where real money and student data flow through the system, so this is muscle memory.
+
+What I'm not: a Zapier/Make/Bubble person, and I don't ship AI as a feature when it's just a wrapper.
+
+Capacity: I can commit serious weekly hours and stay consistent over months, working in tandem with your CTO and the other engineer. Happy to scope a small first piece of work so you can evaluate the fit before any longer commitment.
+
+Rate: $95/hr.
+
+Stephane
+
+
+=== PROPOSAL QUESTIONS ===
+
+What is your Full Stack Experience?
+
+14 years building production web apps end to end across React, Next.js, Vue, Node.js, NestJS, Laravel, Django, and React Native. Three projects that show the range:
+
+1) CourseCareers (EdTech, 5+ years active): Nx monorepo with a NestJS backend and 5+ React frontends (students, coaches, employers, graduates, profiles). Stripe payments with installment plans, stackable discounts, referral commissions, and refunds. Clerk auth. Firebase + Postgres on GCP. Cloudflare layer for A/B testing and routing between a Webflow marketing site and the app. Full GitHub Actions CI/CD with Playwright e2e. I also collaborated on RAG and AI SMS features.
+
+2) Tamarac Airport (built from scratch): Next.js 14 + Supabase + Vercel. Postgres schema design, RLS policies, Supabase Auth, Storage, Edge Functions. OpenLayers GIS for the airport map. Lease and payment workflows, maintenance task tracking, gate code management, PDF generation. Plus a companion Flutter mobile app.
+
+3) Projectous (my own SaaS, 10+ years): Vue/TypeScript frontend, Laravel backend, Socket.io for real-time, React Native mobile, Electron desktop, QuickBooks integration, plus an MCP server for AI-driven code changes on client projects.
+
+
+Do you have experience with SEO workflows or functionalities?
+
+Honest answer: I haven't built a dedicated SEO product. The closest adjacent work has been on CourseCareers, where I own the Cloudflare layer that routes between a Webflow marketing site and the app, A/B-tests landing pages, and handles caching/edge logic. I've also dealt with the boring-but-real on-page side: structured data, sitemaps, redirects, canonicals, and indexability concerns during the WordPress-to-modern-stack migration there.
+
+What I bring instead is the engine underneath the product you're building: workflow orchestration, LLM-backed pipelines, integrations with crawl/keyword/rank APIs, and the data plumbing to make it all reliable. The SEO domain knowledge I'll learn from your team and the existing UX work.
+
+
+Do you have experience building AI native products?
+
+Yes:
+- RAG chatbot over video transcripts (embeddings, vector retrieval, chunking strategy, evaluation).
+- Career-matching chatbot with structured outputs.
+- AI SMS engagement system with branching logic and scheduled follow-ups.
+- MCP server for Projectous so clients can trigger AI-driven code changes without local checkouts.
+- Day-to-day, I use Claude Code and similar agents inside my own dev workflow, which gives me a real feel for where agentic systems work well and where they fail.
+
+I've used OpenAI and Anthropic APIs in production. I treat AI features the same as any other system: structured outputs, retries, cost monitoring, eval/regression checks, and a non-AI fallback path when it matters.
+
+
+How do you up skill personally?
+
+I'm self-taught. The pattern that works for me is to pick the next real project as the forcing function: if a client needs something I haven't done, I learn it by building it, then refactor once I see what the right shape is. Supabase, Next.js App Router, MCP, RAG pipelines, and Flutter all entered my stack that way.
+
+Outside of client work, Projectous is the sandbox. It's where I try things that aren't justifiable on a client clock yet, so by the time a client asks for it I've already broken it and rebuilt it once. I also read other people's production code, especially when a library I depend on does something I don't fully understand. Reading source beats reading tutorials.

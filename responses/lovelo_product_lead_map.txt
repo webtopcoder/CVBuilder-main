@@ -1,0 +1,27 @@
+Hi,
+
+I am US-based (San Diego) and a strong fit for this. I run a development agency and have led product on several platforms, and one of my recent builds is directly on point: a municipal operations platform with interactive mapping built on OpenLayers GIS, where the whole experience was location-based, layering map data over real geography and tying records to coordinates.
+
+That combination, product leadership plus hands-on mapping and location work, is what Lovelo needs to audit and plan around.
+
+A bit more on the relevant background:
+
+- Mapping and location: built GIS-driven map interfaces (OpenLayers), spatial data, and location-tied records and views, including work for my client Earthviews. Comfortable reasoning about routes, points of interest, and how a map drives an experience rather than just dropping pins.
+- Product leadership: led product strategy and UX on an education platform and on my own SaaS product (10+ years live), balancing what to build, what to prioritize, and what to cut.
+- I work day to day with developers, designers, and content creators, so collaborating across that mix is normal for me.
+
+For the initial phase you described, here is how I would approach it:
+
+1. The 1-hour intro call to understand the vision, the team, and where you want to take the platform.
+2. A hands-on review of the current platform, mapping setup, and supporting systems.
+3. A written audit: what is working, what to improve, and a prioritized list (quick wins vs larger bets).
+4. A scope estimate for the next phase with suggested milestones and next steps.
+
+The 4-hour, $125 framing works for me as a starting point to confirm fit on both sides. If we click, I would be glad to continue as the product lead.
+
+Two things I would want to know early: what the current stack and map provider are, and where you feel the biggest gaps sit today, whether that is usability, the mapping and storytelling layer, or the AI piece.
+
+Happy to set up the intro call whenever suits your team.
+
+Best,
+Stephane

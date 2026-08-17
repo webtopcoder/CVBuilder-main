@@ -1,0 +1,42 @@
+Hi,
+
+I run a San Diego development agency and build exactly this kind of thing: customer-facing portals that capture structured data, branch by user path, handle document uploads, and hand a clean packet to internal staff. Your Phase 1 scope is well defined and very buildable.
+
+A few relevant examples:
+
+- A municipal airport operations platform I built from scratch (Next.js, PostgreSQL, document uploads, role-based admin review). Public intake on one side, a staff review dashboard on the other, which is structurally close to what you are describing.
+- A pharmacy system on Django handling regulated healthcare data, secure file handling, and third-party API certification. That is where the secure-upload and compliance discipline comes from.
+- My own project-management SaaS (10+ years live) with multiple third-party integrations and webhook workflows.
+
+On your specific asks:
+
+CRM integration: I have integrated several CRMs and APIs. EspoCRM has a clean REST API, so pushing a deal-start packet into it (or another CRM) as a structured lead/record is straightforward and is a natural Phase 2 item.
+
+Secure file uploads: ID and title docs go to private object storage, not a public web folder, with signed time-limited access, file-type and size validation, and a virus-scan hook. Only authenticated staff can view them.
+
+Recommended stack:
+- Next.js (one codebase for the customer flow and the admin review pages)
+- PostgreSQL for submissions
+- S3-compatible object storage (self-hostable with MinIO, or your cloud) for uploads
+- SendGrid for staff notification emails
+- Docker Compose for deployment on a server or cloud account you own
+- Built API/webhook-first so CRM, deposits, DocuSign, and lender steps drop in later without a rewrite
+
+This keeps everything self-hosted and fully owned by Seguin RV. I am glad to sign a work-for-hire and confidentiality agreement; you own the code, design, data, and workflow.
+
+Suggested milestones:
+
+1. Discovery plus schema and flow design (unit capture from inventory, cash vs finance branching)
+2. Customer portal: unit info, process video, path selection, tow-vehicle questionnaire, accessory checklist, delivery/pickup preference
+3. Secure ID/title upload and database-backed submissions
+4. Staff notification email and admin review dashboard, which gives you a working Phase 1 MVP
+5. Phase 2 and beyond: EspoCRM integration, deposits, DocuSign, lender workflow
+
+Rough Phase 1 timeline is about 4 to 6 weeks depending on final flow details, delivered in working increments so you see progress at each milestone instead of one big drop at the end.
+
+Two things would help me tighten the estimate: how the customer arrives from the inventory page (URL parameters, an API on your inventory site, or manual entry), and what your finance path connects to today for prequalification.
+
+Happy to jump on a quick call to walk through the flow.
+
+Best,
+Stephane

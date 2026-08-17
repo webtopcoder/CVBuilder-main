@@ -1,0 +1,14 @@
+Hi,
+
+I just helped recover a platform from a previous development team. I had to start a new repo in the owner's GitHub account, add the CI/CD pipeline, and migrate and replace the environment variables. That project happens to be Python as well, though it uses Django rather than FastAPI. The two share the same async and Pydantic foundation, so I will be productive from the start.
+
+On the rest of your stack: I have years of React on the frontend, and I have built Stripe subscription and webhook handling in production: idempotency, failed renewals, and keeping webhook state in sync with the database. Supabase is increasingly common, so I have solid experience there too, with both auth and Postgres.
+
+I also run my own SaaS product, so you can get a sense of how I approach things: projectous.com
+
+I work well with non-technical founders. You will always understand what I am doing and why, and I will tell you when I think a decision is ill-advised rather than just proceed without letting you know.
+
+It sounds like you already know what the next steps would be. I am happy to start getting you back in control and see if we enjoy working together.
+
+Best,
+Stephane

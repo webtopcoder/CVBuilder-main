@@ -1,0 +1,13 @@
+Hi there,
+
+The discipline in this brief is what made me want to write — you've already drawn the privacy line (no per-DMG builds, no fingerprinting, no IP to PostHog), which usually saves the engineering itself.
+
+A bit of relevant context: I've shipped Electron apps before (Projectous, my own SaaS — Electron desktop with git integrations), and a lot of marketing-funnel attribution work (Cloudflare A/B routing + analytics on CourseCareers, conversion tracking across multiple e-commerce builds). PostHog specifically I've integrated; Mixpanel/GA/Tag Manager are my default toolkit, so the mental model carries over directly.
+
+One upfront thought: at ~100 downloads/week (~14/day), the high-signal probabilistic match is usually a 60-minute window with three signals — hashed-IP match, timezone match, locale match. Score high if all three align, medium if two, low if one, unmatched otherwise. That's plenty unique at your volume without getting fancy.
+
+A quick question that would sharpen scope: what's the backend stack — Node/Postgres, Supabase, something else? That'll affect the timeline estimate more than the matching logic itself.
+
+Would love to hop on a quick call.
+
+— Stephane

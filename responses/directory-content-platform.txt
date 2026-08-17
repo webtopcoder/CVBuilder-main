@@ -1,0 +1,45 @@
+PLATFORM
+
+One thing I would change from PsychologyToday: the search-to-contact flow. Their result list makes you open each profile to find out whether a provider takes your insurance and is actually accepting new clients, and the contact step is a generic message blast. I would surface insurance, availability, and "accepting new clients" right on the result card, and replace the blast with a short structured intake that only reaches providers who can actually take the person. Fewer dead-end inquiries on both sides.
+
+Now the build.
+
+Stack (your preference lines up with what I would pick anyway):
+- Next.js (App Router) + React, server-rendered for SEO, hosted on Vercel
+- PostgreSQL, managed (Neon or RDS)
+- Stripe Billing for the three tiers, proration, upgrade/downgrade
+- Typesense for search and filters (Algolia also works; Typesense keeps per-record cost down at directory scale)
+- Mapbox for map-based search
+- Resend for transactional email
+- JSON-LD structured data, sitemaps, and per-page SEO fields built into the CMS, with Lighthouse 90+ and WCAG AA written in as acceptance criteria, not afterthoughts
+
+Why: it is the direction the brief already leans, and SSR plus a relational core is the right call for a content-and-directory site that has to rank in search and handle tier-gated access cleanly.
+
+Relevant work (happy to walk through these on a call):
+- Tamarac: a municipal operations platform we built from scratch in Next.js + Postgres with map-based search, filtering, and a full admin layer. The closest structural match to your directory, map, and admin.
+- Greenbite: a multi-organization platform serving 40 schools and $3M+/year, with tiered org/individual access and recurring billing. Maps to your provider portal, the three tiers, and subscriptions.
+- CourseCareers: a content-heavy platform with multi-author articles, SEO, and payments. Maps to your CMS, contributor workflow, and article system.
+
+Team: Techaround, a San Diego agency I founded in 2012, 10-15 people. For this you would have a lead full-stack dev, a second dev, our designer, and me on product and architecture. Not a solo freelancer.
+
+Design: yes, we include UI/UX. We can design it end to end or work from designs and brand you provide. The PsychologyToday reference gives a clear structural starting point either way.
+
+Timeline (milestones):
+1. Discovery, design, and schema (2-3 wks)
+2. Public site: directory, search/filters, map, profiles (3-4 wks)
+3. Article/CMS, SEO, resource center (2-3 wks)
+4. Provider portal: signup, profile editor, Stripe tiers, inquiries, analytics (3-4 wks)
+5. Admin: approvals, verification, moderation, feature flags (2 wks)
+6. Quizzes, events, community/forum embed (2 wks)
+7. Hardening: Lighthouse, accessibility, docs, handoff training (1-2 wks)
+Roughly 4-5 months end to end, with a usable demo at each milestone.
+
+Pricing: I would structure this fixed-price by milestone with a cap, firmed up after one scoping call (the screeners, tier rules, and moderation depth are what swing the number). The 30 days of post-launch bug fixes are included, and ongoing maintenance after that runs on a monthly retainer sized to how active you want us.
+
+You own the GitHub repo from day one, with deployment and admin docs and a live handoff session as listed.
+
+Open to a call whenever you are shortlisting.
+
+Best,
+Stephane Deuvaert
+Techaround

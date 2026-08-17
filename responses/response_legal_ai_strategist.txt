@@ -1,0 +1,24 @@
+Hi,
+
+I am a solutions architect and I run a small development agency. Most of my work is the shape of what you describe: a non-technical owner has a problem, I work out whether to buy something, configure something, or build it, then I build the approved version and hand it over. I also run my own SaaS product, projectous.com, so build-versus-buy and "is this worth maintaining ourselves" are decisions I make constantly with my own money.
+
+My hands-on Microsoft work is Power Automate and DevOps rather than Copilot Studio, but I use AI tools regularly. I would ramp on that part of your stack and not charge you for that initial learning curve. What I do bring is the judgment about what is worth building, the ability to actually build it, and a habit of telling non-technical stakeholders when an idea will cost more than it returns.
+
+On the legal side, I have worked with a number of law firms and built a platform that handled payments for lawyers, so attorney workflows and the way firms think about risk and process are familiar to me.
+
+Answers to your questions:
+
+1. I have not led a generative-AI build inside a law firm specifically. My closest legal work is the lawyer payments platform and ongoing firm website and automation work. My AI implementation experience comes from other clients, including AI chatbots I built for an education platform. The transferable part is the workflow design and the stakeholder side, which is the same regardless of industry.
+
+2. Power Automate and DevOps pipelines I have built hands-on. Copilot, Copilot Studio, and Power BI I know conceptually and have tinkered with, but I've used so many tools that I can ramp up quickly on Copilot Studio specifically. I would rather set that expectation now than have you discover it later.
+
+3. I typically look out around 6 months (especially now with AI) for what the actual need is and decide accordingly. For example, some clients are very picky and I know that they will want to customize every inch of every screen. For them, I might try something off-the-shelf if the timeline is short or cost is a prevailing factor, but ultimately prebuilt solutions have friction that many clients don't want to deal with. One of my clients has a board of directors pushing them into a platform direction. I am helping them hold that decision back for now because their workflow is very unique to them, but ultimately I think the board will prevail.
+
+4. I would want to either spin up a demo for you to respond to (which can be done in a few minutes now with AI) or go through an existing solution and see if you can articulate exactly why it's effective. From there, we would get an outline of what's actually needed from features, design, user experience, flows, etc before spending any real time building or adopting anything. I'm doing that with a warehouse management system now: delivering documents for them to review and a demo of the interface they will be using.
+
+5. I measure against a baseline you capture before anything ships: hours per contract review, turnaround time, and volume. After that I track time saved, adoption (whether attorneys actually use it, since a tool no one opens has zero return no matter how good the demo was), the miss rate against human review, and the cost compared to the commercial license you avoid. Measurable value means those numbers moved, not that the technology is impressive.
+
+I would be glad to do a short call and walk through how I would approach your contract-review initiative in the first month.
+
+Best,
+Stephane
